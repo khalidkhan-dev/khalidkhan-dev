@@ -27,10 +27,10 @@
 The tools I use most in my projects — AI automation, Python and .NET.
 
 <p align="center">
-  <img src="assets/tech-ai-automation.svg" width="100%" alt="AI & Automation: n8n, Make, Zapier, Gemini API, AI Agents, Prompt Engineering, CRM Automation, Lead Generation"/>
-  <img src="assets/tech-languages.svg" width="100%" alt="Languages: Python, C#, JavaScript, HTML5, CSS3"/>
-  <img src="assets/tech-frameworks.svg" width="100%" alt="Frameworks & Runtime: .NET MAUI, .NET, Flask, Node.js"/>
-  <img src="assets/tech-tools.svg" width="100%" alt="Tools & Platforms: Git, GitHub, REST API, Webhooks, JSON, Google Sheets, Google Drive"/>
+  <img src="assets/tech-ai-automation-v2.svg" width="100%" alt="AI &amp; Automation: n8n, Make, Zapier, Gemini API, AI Agents, Prompt Engineering, CRM Automation, Lead Generation"/>
+  <img src="assets/tech-languages-v2.svg" width="100%" alt="Languages: Python, C#, JavaScript, HTML5, CSS3"/>
+  <img src="assets/tech-frameworks-v2.svg" width="100%" alt="Frameworks &amp; Runtime: .NET MAUI, .NET, Flask, Node.js"/>
+  <img src="assets/tech-tools-v2.svg" width="100%" alt="Tools &amp; Platforms: Git, GitHub, REST API, Webhooks, JSON, Google Sheets, Google Drive"/>
 </p>
 
 ---
