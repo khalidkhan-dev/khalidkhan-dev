@@ -22,75 +22,32 @@
 
 ---
 
-# 🛠️ Tech Arsenal
+<p align="center">
+  <img src="assets/tech-arsenal-banner.svg" width="100%" alt="Tech Arsenal - the tools and technologies behind my projects"/>
+</p>
 
-<div align="center">
-
-## 🤖 AI & Automation
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55"/>
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/n8n.svg" width="55"/>
-<img src="https://cdn.simpleicons.org/googlegemini" width="55"/>
-
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-14B8A6?style=for-the-badge)
-
----
-
-## ⚡ Workflow Automation
-
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/n8n.svg" width="55"/>
-<img src="https://cdn.simpleicons.org/make" width="55"/>
-<img src="https://cdn.simpleicons.org/zapier" width="55"/>
-
-![CRM Automation](https://img.shields.io/badge/CRM%20Automation-0F9D58?style=for-the-badge)
-![Lead Generation](https://img.shields.io/badge/Lead%20Generation-F59E0B?style=for-the-badge)
-
----
-
-## 💻 Programming Languages
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55"/>
-
----
-
-## 📱 Frameworks & Libraries
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="55"/>
-
-![.NET MAUI](https://img.shields.io/badge/.NET%20MAUI-512BD4?style=for-the-badge)
-
----
-
-## ☁️ Cloud & AI Platforms
-
-<img src="https://cdn.simpleicons.org/googlegemini" width="55"/>
-
----
-
-## 🔗 Development Tools
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="55"/>
-
-![REST API](https://img.shields.io/badge/REST%20API-0284C7?style=for-the-badge)
-![Webhooks](https://img.shields.io/badge/Webhooks-E11D48?style=for-the-badge)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge)
-
----
-
-## 📂 Productivity Tools
-
-<img src="https://cdn.simpleicons.org/googlesheets" width="55"/>
-<img src="https://cdn.simpleicons.org/googledrive" width="55"/>
-
-</div>
+<table>
+<tr>
+<td align="center" width="50%" valign="top">
+<h3>AI &amp; Automation</h3>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/> <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make"/> <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier"/> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/> <img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge" alt="AI Agents"/> <img src="https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=for-the-badge" alt="Prompt Engineering"/> <img src="https://img.shields.io/badge/CRM%20Automation-0F9D58?style=for-the-badge" alt="CRM Automation"/> <img src="https://img.shields.io/badge/Lead%20Generation-D97706?style=for-the-badge" alt="Lead Generation"/>
+</td>
+<td align="center" width="50%" valign="top">
+<h3>Languages</h3>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
+<h3>Frameworks &amp; Runtime</h3>
+<img src="https://img.shields.io/badge/.NET%20MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET MAUI"/> <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+</td>
+<td align="center" width="50%" valign="top">
+<h3>Tools &amp; Platforms</h3>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/REST%20API-0284C7?style=for-the-badge" alt="REST API"/> <img src="https://img.shields.io/badge/Webhooks-E11D48?style=for-the-badge" alt="Webhooks"/> <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/> <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"/> <img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive"/>
+</td>
+</tr>
+</table>
 
 ---
 
