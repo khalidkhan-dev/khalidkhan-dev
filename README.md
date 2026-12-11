@@ -22,32 +22,25 @@
 
 ---
 
-<p align="center">
-  <img src="assets/tech-arsenal-banner.svg" width="100%" alt="Tech Arsenal - the tools and technologies behind my projects"/>
-</p>
+## 🛠️ Tech Arsenal
 
-<table>
-<tr>
-<td align="center" width="50%" valign="top">
-<h3>AI &amp; Automation</h3>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/> <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make"/> <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier"/> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/> <img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge" alt="AI Agents"/> <img src="https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=for-the-badge" alt="Prompt Engineering"/> <img src="https://img.shields.io/badge/CRM%20Automation-0F9D58?style=for-the-badge" alt="CRM Automation"/> <img src="https://img.shields.io/badge/Lead%20Generation-D97706?style=for-the-badge" alt="Lead Generation"/>
-</td>
-<td align="center" width="50%" valign="top">
-<h3>Languages</h3>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%" valign="top">
-<h3>Frameworks &amp; Runtime</h3>
-<img src="https://img.shields.io/badge/.NET%20MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET MAUI"/> <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-</td>
-<td align="center" width="50%" valign="top">
-<h3>Tools &amp; Platforms</h3>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/REST%20API-0284C7?style=for-the-badge" alt="REST API"/> <img src="https://img.shields.io/badge/Webhooks-E11D48?style=for-the-badge" alt="Webhooks"/> <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/> <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"/> <img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive"/>
-</td>
-</tr>
-</table>
+The tools I use most in my projects — AI automation, Python and .NET.
+
+**AI & Automation**
+
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/> <img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=white" alt="Make"/> <img src="https://img.shields.io/badge/Zapier-FF4A00?style=flat-square&logo=zapier&logoColor=white" alt="Zapier"/> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/> <img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=flat-square" alt="AI Agents"/> <img src="https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=flat-square" alt="Prompt Engineering"/> <img src="https://img.shields.io/badge/CRM%20Automation-0F9D58?style=flat-square" alt="CRM Automation"/> <img src="https://img.shields.io/badge/Lead%20Generation-D97706?style=flat-square" alt="Lead Generation"/>
+
+**Languages**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/C%23-239120?style=flat-square" alt="C#"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3"/>
+
+**Frameworks & Runtime**
+
+<img src="https://img.shields.io/badge/.NET%20MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET MAUI"/> <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+
+**Tools & Platforms**
+
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/REST%20API-0284C7?style=flat-square" alt="REST API"/> <img src="https://img.shields.io/badge/Webhooks-E11D48?style=flat-square" alt="Webhooks"/> <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white" alt="JSON"/> <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets"/> <img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=flat-square&logo=googledrive&logoColor=white" alt="Google Drive"/>
 
 ---
 
