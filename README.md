@@ -96,12 +96,62 @@
 
 ## 📂 Featured Projects
 
-- [ProxyBlock](https://github.com/khalidkhan-dev/ProxyBlock) — Proxy-proof smart attendance system (SCD Group M project), built with C# and .NET MAUI.
-- [Memora AI Chatbot](https://github.com/khalidkhan-dev/memora-ai-chatbot) — Stateful conversational AI with session memory, built with Flask and the Gemini API.
-- [Intelligent Code Reviewer](https://github.com/khalidkhan-dev/intelligent-code-reviewer) — AI code reviewer and explainer that reports bugs and returns refactored code.
-- [Multimodal Image Generation Studio](https://github.com/khalidkhan-dev/multimodal-image-generation-studio) — Production-style text-to-image Python pipeline.
-- [Fashion Hub AI Automation](https://github.com/khalidkhan-dev/fashion-hub-ai-automation) — Make-based automation for customer management, social publishing and Instagram engagement.
-- [Portfolio](https://github.com/khalidkhan-dev/khalidkhan-portfolio) — My personal portfolio website: https://khalid-khan.me
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=2500&pause=800&color=22C55E&center=true&vCenter=true&width=700&lines=AI+Automation+Projects;Software+Engineering+Projects;Built+to+Solve+Real+Problems" alt="Featured Projects"/>
+</div>
+
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="70" alt="ProxyBlock"/>
+<h3><a href="https://github.com/khalidkhan-dev/ProxyBlock">🛡️ ProxyBlock</a></h3>
+<p>Proxy-proof smart attendance system — SCD Group M project.</p>
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
+<img src="https://img.shields.io/badge/.NET%20MAUI-512BD4?style=for-the-badge" alt=".NET MAUI"/>
+</td>
+<td align="center" width="50%">
+<img src="https://cdn.simpleicons.org/googlegemini" width="70" alt="Memora AI Chatbot"/>
+<h3><a href="https://github.com/khalidkhan-dev/memora-ai-chatbot">🧠 Memora AI Chatbot</a></h3>
+<p>Stateful conversational AI with session memory.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge" alt="Gemini API"/>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="70" alt="Intelligent Code Reviewer"/>
+<h3><a href="https://github.com/khalidkhan-dev/intelligent-code-reviewer">🔍 Intelligent Code Reviewer</a></h3>
+<p>AI code reviewer and explainer that reports bugs and returns refactored code.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/AI%20Agents-14B8A6?style=for-the-badge" alt="AI Agents"/>
+</td>
+<td align="center" width="50%">
+<img src="https://cdn.simpleicons.org/googlegemini" width="70" alt="Multimodal Image Generation Studio"/>
+<h3><a href="https://github.com/khalidkhan-dev/multimodal-image-generation-studio">🎨 Image Generation Studio</a></h3>
+<p>Production-style multimodal text-to-image Python pipeline.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Text--to--Image-E11D48?style=for-the-badge" alt="Text to Image"/>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="https://cdn.simpleicons.org/make" width="70" alt="Fashion Hub AI Automation"/>
+<h3><a href="https://github.com/khalidkhan-dev/fashion-hub-ai-automation">👗 Fashion Hub AI Automation</a></h3>
+<p>Make-based automation for customer management, social publishing and Instagram engagement.</p>
+<img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge" alt="Make"/>
+<img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets"/>
+<img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=for-the-badge" alt="Gemini AI"/>
+</td>
+<td align="center" width="50%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="70" alt="Portfolio"/>
+<h3><a href="https://github.com/khalidkhan-dev/khalidkhan-portfolio">🌐 Portfolio Website</a></h3>
+<p>My personal portfolio showcasing AI automation and software projects.</p>
+<a href="https://khalid-khan.me"><img src="https://img.shields.io/badge/Visit%20Live%20Site-22C55E?style=for-the-badge" alt="Visit Live Site"/></a>
+<img src="https://img.shields.io/badge/HTML%20%7C%20CSS%20%7C%20JS-F59E0B?style=for-the-badge" alt="HTML CSS JS"/>
+</td>
+</tr>
+</table>
 
 ---
 
