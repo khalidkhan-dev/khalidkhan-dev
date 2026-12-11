@@ -110,34 +110,40 @@
 
 ---
 
+## 📊 GitHub Activity
+
+A look at what I've been building and how often I code.
+
 <p align="center">
-  <img src="assets/github-activity-banner.svg" width="100%" alt="GitHub Activity — Consistency, Code, Contributions"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/contribution-snake.svg" />
+    <img alt="Khalid's contribution graph snake animation" src="assets/contribution-snake.svg" />
+  </picture>
 </p>
 
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khalidkhan-dev&theme=radical" width="100%" alt="Khalid Abbas Khan GitHub Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khalidkhan-dev&theme=tokyonight" width="100%" alt="Khalid Abbas Khan GitHub Stats"/>
 </td>
 <td align="center" width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khalidkhan-dev&theme=radical" width="100%" alt="Top Languages by Repo"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khalidkhan-dev&theme=tokyonight" width="100%" alt="Top Languages by Repo"/>
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=khalidkhan-dev&theme=radical" width="100%" alt="Top Languages by Commit"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=khalidkhan-dev&theme=tokyonight" width="100%" alt="Top Languages by Commit"/>
 </td>
 <td align="center" width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=khalidkhan-dev&theme=radical&utcOffset=5" width="100%" alt="Productive Time (UTC +5)"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=khalidkhan-dev&theme=tokyonight&utcOffset=5" width="100%" alt="Productive Time (UTC +5)"/>
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=khalidkhan-dev&background=45,141321,3B1055,0F2B46&border=FE428E&stroke=FE428E&ring=FE428E&fire=F8D847&currStreakNum=F8D847&sideNums=A9FEF7&currStreakLabel=FE428E&sideLabels=A9FEF7&dates=A9FEF7&border_radius=12" width="86%" alt="Khalid Abbas Khan GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=khalidkhan-dev&theme=tokyonight&hide_border=true" width="70%" alt="Khalid Abbas Khan GitHub Streak"/>
 </p>
-
-<p align="center"><i>✨ Consistency beats intensity — one commit at a time ✨</i></p>
 
 <p align="center">
   <img src="assets/ai-philosophy-banner-v2.svg" width="100%" alt="AI Philosophy — Automation should remove repetitive work, so people can focus on work that actually matters."/>
