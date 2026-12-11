@@ -1,8 +1,12 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=36&duration=3000&pause=1000&color=7FFFD4&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B%2C+I'm+Khalid+Abbas+Khan;AI+Automation+Developer;AI+Agents+%7C+Workflow+Automation;n8n+%7C+Make+%7C+Zapier;Python+%7C+C%23+%7C+.NET+MAUI;Building+AI+Solutions+for+Real+Businesses+%F0%9F%9A%80)](https://git.io/typing-svg)
 
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:14532D&height=180&section=header&text=Khalid%20Abbas%20Khan&fontSize=42&fontColor=7FFFD4&animation=fadeIn)
+
 ---
 
 ## 👋 About Me
+
+<img align="right" alt="coding" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 🎓 BS Software Engineering Student at The Islamia University of Bahawalpur
 
@@ -61,6 +65,12 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="55"/>
 
 ![.NET MAUI](https://img.shields.io/badge/.NET%20MAUI-512BD4?style=for-the-badge)
+
+---
+
+## ☁️ Cloud & AI Platforms
+
+<img src="https://cdn.simpleicons.org/googlegemini" width="55"/>
 
 ---
 
