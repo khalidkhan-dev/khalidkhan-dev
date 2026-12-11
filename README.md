@@ -122,27 +122,8 @@ A look at what I've been building and how often I code.
   </picture>
 </p>
 
-<table>
-<tr>
-<td align="center" width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khalidkhan-dev&theme=tokyonight" width="100%" alt="Khalid Abbas Khan GitHub Stats"/>
-</td>
-<td align="center" width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khalidkhan-dev&theme=tokyonight" width="100%" alt="Top Languages by Repo"/>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=khalidkhan-dev&theme=tokyonight" width="100%" alt="Top Languages by Commit"/>
-</td>
-<td align="center" width="50%">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=khalidkhan-dev&theme=tokyonight&utcOffset=5" width="100%" alt="Productive Time (UTC +5)"/>
-</td>
-</tr>
-</table>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=khalidkhan-dev&theme=tokyonight&hide_border=true" width="70%" alt="Khalid Abbas Khan GitHub Streak"/>
+  <img src="assets/github-stats-panel.svg" width="100%" alt="My GitHub in numbers — 73 contributions in the last year, 10 public repositories, 17 active days, longest streak 3 days. Top languages: Python, HTML, C#, CSS, JavaScript."/>
 </p>
 
 <p align="center">
