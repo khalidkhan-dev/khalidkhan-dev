@@ -182,9 +182,9 @@
 
 <p align="center"><i>✨ Consistency beats intensity — one commit at a time ✨</i></p>
 
-## 🤖 AI Philosophy
-
-> *"Automation should remove repetitive work, so people can focus on work that actually matters."*
+<p align="center">
+  <img src="assets/ai-philosophy-banner.svg" width="100%" alt="AI Philosophy — Automation should remove repetitive work, so people can focus on work that actually matters."/>
+</p>
 
 ## 🌐 Socials
 
