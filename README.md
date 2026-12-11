@@ -123,7 +123,7 @@ A look at what I've been building and how often I code.
 </p>
 
 <p align="center">
-  <img src="assets/github-stats-panel.svg" width="100%" alt="My GitHub in numbers — 73 contributions in the last year, 10 public repositories, 17 active days, longest streak 3 days. Top languages: Python, HTML, C#, CSS, JavaScript."/>
+  <sub>73 contributions in the last year &nbsp;·&nbsp; 10 public repositories &nbsp;·&nbsp; longest streak 3 days</sub>
 </p>
 
 <p align="center">
