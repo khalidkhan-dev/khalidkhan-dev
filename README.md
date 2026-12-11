@@ -153,15 +153,34 @@
 
 ---
 
-## 📊 GitHub Activity
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=khalidkhan-dev&background=0D1117&border=14532D&stroke=166534&ring=22C55E&fire=4ADE80&currStreakNum=4ADE80&sideNums=22C55E&currStreakLabel=4ADE80&sideLabels=22C55E&dates=86EFAC" alt="Khalid Abbas Khan GitHub Streak"/>
+  <img src="assets/github-activity-banner.svg" width="100%" alt="GitHub Activity — Consistency, Code, Contributions"/>
 </p>
 
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khalidkhan-dev&theme=radical" width="100%" alt="Khalid Abbas Khan GitHub Stats"/>
+</td>
+<td align="center" width="50%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khalidkhan-dev&theme=radical" width="100%" alt="Top Languages by Repo"/>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=khalidkhan-dev&theme=radical" width="100%" alt="Top Languages by Commit"/>
+</td>
+<td align="center" width="50%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=khalidkhan-dev&theme=radical&utcOffset=5" width="100%" alt="Productive Time (UTC +5)"/>
+</td>
+</tr>
+</table>
+
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=khalidkhan-dev&theme=tokyonight" alt="Khalid Abbas Khan GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com/?user=khalidkhan-dev&background=45,141321,3B1055,0F2B46&border=FE428E&stroke=FE428E&ring=FE428E&fire=F8D847&currStreakNum=F8D847&sideNums=A9FEF7&currStreakLabel=FE428E&sideLabels=A9FEF7&dates=A9FEF7&border_radius=12" width="86%" alt="Khalid Abbas Khan GitHub Streak"/>
 </p>
+
+<p align="center"><i>✨ Consistency beats intensity — one commit at a time ✨</i></p>
 
 ## 🤖 AI Philosophy
 
