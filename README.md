@@ -96,21 +96,19 @@
 
 ## 📂 Featured Projects
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=2500&pause=800&color=22C55E&center=true&vCenter=true&width=700&lines=AI+Automation+Projects;Software+Engineering+Projects;Built+to+Solve+Real+Problems" alt="Featured Projects"/>
-</div>
+<p align="center"><i>Animated demos — watch each project in action</i></p>
 
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=18&duration=2200&pause=700&color=22C55E&center=true&vCenter=true&width=340&lines=%F0%9F%93%B1+Student+marks+attendance;%F0%9F%9B%A1%EF%B8%8F+Proxy+attempt+blocked;%E2%9C%85+Attendance+verified" alt="ProxyBlock animation"/>
+<img src="assets/projects/proxyblock-demo.svg" width="100%" alt="ProxyBlock animated demo"/>
 <h3><a href="https://github.com/khalidkhan-dev/ProxyBlock">🛡️ ProxyBlock</a></h3>
 <p>Proxy-proof smart attendance system — SCD Group M project.</p>
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
 <img src="https://img.shields.io/badge/.NET%20MAUI-512BD4?style=for-the-badge" alt=".NET MAUI"/>
 </td>
 <td align="center" width="50%">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=18&duration=2200&pause=700&color=8E75B2&center=true&vCenter=true&width=340&lines=%F0%9F%92%AC+User+starts+chatting;%F0%9F%A7%A0+AI+remembers+context;%E2%9C%A8+Smart+reply+generated" alt="Memora AI animation"/>
+<img src="assets/projects/memora-demo.svg" width="100%" alt="Memora AI animated demo"/>
 <h3><a href="https://github.com/khalidkhan-dev/memora-ai-chatbot">🧠 Memora AI Chatbot</a></h3>
 <p>Stateful conversational AI with session memory.</p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -120,14 +118,14 @@
 </tr>
 <tr>
 <td align="center" width="50%">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=18&duration=2200&pause=700&color=38BDF8&center=true&vCenter=true&width=340&lines=%F0%9F%93%84+Code+submitted;%F0%9F%94%8D+Bugs+detected;%F0%9F%9B%A0%EF%B8%8F+Refactored+code+returned" alt="Code Reviewer animation"/>
+<img src="assets/projects/code-reviewer-demo.svg" width="100%" alt="Code Reviewer animated demo"/>
 <h3><a href="https://github.com/khalidkhan-dev/intelligent-code-reviewer">🔍 Intelligent Code Reviewer</a></h3>
 <p>AI code reviewer and explainer that reports bugs and returns refactored code.</p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/AI%20Agents-14B8A6?style=for-the-badge" alt="AI Agents"/>
 </td>
 <td align="center" width="50%">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=18&duration=2200&pause=700&color=E11D48&center=true&vCenter=true&width=340&lines=%E2%9C%8D%EF%B8%8F+Prompt+entered;%F0%9F%8E%A8+Image+generating...;%F0%9F%96%BC%EF%B8%8F+Artwork+ready" alt="Image Generation animation"/>
+<img src="assets/projects/image-studio-demo.svg" width="100%" alt="Image Generation animated demo"/>
 <h3><a href="https://github.com/khalidkhan-dev/multimodal-image-generation-studio">🎨 Image Generation Studio</a></h3>
 <p>Production-style multimodal text-to-image Python pipeline.</p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -136,7 +134,7 @@
 </tr>
 <tr>
 <td align="center" width="50%">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=18&duration=2200&pause=700&color=F59E0B&center=true&vCenter=true&width=340&lines=%F0%9F%9B%8D%EF%B8%8F+New+customer+arrives;%E2%9A%99%EF%B8%8F+Automation+runs;%F0%9F%93%B8+Post+published" alt="Fashion Hub animation"/>
+<img src="assets/projects/fashion-hub-demo.svg" width="100%" alt="Fashion Hub animated demo"/>
 <h3><a href="https://github.com/khalidkhan-dev/fashion-hub-ai-automation">👗 Fashion Hub AI Automation</a></h3>
 <p>Make-based automation for customer management, social publishing and Instagram engagement.</p>
 <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge" alt="Make"/>
@@ -144,7 +142,7 @@
 <img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=for-the-badge" alt="Gemini AI"/>
 </td>
 <td align="center" width="50%">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=18&duration=2200&pause=700&color=7FFFD4&center=true&vCenter=true&width=340&lines=%F0%9F%91%8B+Visitor+arrives;%F0%9F%93%82+Projects+explored;%F0%9F%93%A9+Contact+message+sent" alt="Portfolio animation"/>
+<img src="assets/projects/portfolio-demo.svg" width="100%" alt="Portfolio animated demo"/>
 <h3><a href="https://github.com/khalidkhan-dev/khalidkhan-portfolio">🌐 Portfolio Website</a></h3>
 <p>My personal portfolio showcasing AI automation and software projects.</p>
 <a href="https://khalid-khan.me"><img src="https://img.shields.io/badge/Visit%20Live%20Site-22C55E?style=for-the-badge" alt="Visit Live Site"/></a>

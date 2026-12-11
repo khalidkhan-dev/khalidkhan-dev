@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Image Generation Studio animated demo">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0d1117"/><stop offset="0.55" stop-color="#101827"/><stop offset="1" stop-color="#7c2d12"/>
+</linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#7c2d12"/>
+</linearGradient>
+<linearGradient id="art" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f59e0b"/><stop offset="0.5" stop-color="#ec4899"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<clipPath id="reveal"><rect x="300" y="104" width="0" height="176" rx="14"><animate attributeName="width" dur="6s" repeatCount="indefinite" values="0;0;292;292;292" keyTimes="0;0.38;0.72;0.93;1"/></rect></clipPath>
+</defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<circle cx="590" cy="18" r="120" fill="#fb7185" opacity="0.14"/>
+<circle cx="30" cy="350" r="110" fill="#7c2d12" opacity="0.12"/>
+<rect x="22" y="18" width="596" height="324" rx="20" fill="#111827" stroke="#2b3a52" stroke-width="1.5" />
+<circle cx="48" cy="44" r="6" fill="#ef4444"/><circle cx="70" cy="44" r="6" fill="#f59e0b"/><circle cx="92" cy="44" r="6" fill="#22c55e"/>
+<text x="116" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#f8fafc" text-anchor="start" >Image Generation Studio</text>
+<text x="116" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="start" >Text-to-image pipeline • prompt to artwork</text>
+<g><rect x="520" y="30" width="76" height="26" rx="13" fill="#fb7185" opacity="0.18"/>
+<circle cx="538" cy="43" r="5" fill="#fb7185"><animate attributeName="opacity" dur="1.4s" repeatCount="indefinite" values="0.25;1;0.25"/></circle>
+<text x="550" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#fb7185" text-anchor="start" >LIVE</text></g>
+<line x1="22" y1="78" x2="618" y2="78" stroke="#243248" stroke-width="1.5"/>
+
+<rect x="40" y="92" width="238" height="222" rx="16" fill="#0b1220" stroke="#3b2438" stroke-width="1" />
+<text x="58" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#f9a8d4" text-anchor="start" >Prompt</text>
+<g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.080;0.150;0.93;1"/><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" values="0 12;0 12;0 0;0 0;0 0" keyTimes="0;0.080;0.160;0.93;1"/>><rect x="58" y="128" width="202" height="56" rx="12" fill="#1e293b" stroke="#475569" stroke-width="1" />
+<text x="72" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#f1f5f9" text-anchor="start" >A sunset over</text><text x="72" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#f1f5f9" text-anchor="start" >purple mountains</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.300;0.370;0.93;1"/><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" values="0 10;0 10;0 0;0 0;0 0" keyTimes="0;0.300;0.380;0.93;1"/>><rect x="58" y="196" width="202" height="40" rx="20" fill="url(#acc)"/>
+<text x="159" y="221" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" >Generate Image</text></g>
+<text x="58" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#94a3b8" text-anchor="start" >Generating...</text>
+<rect x="58" y="272" width="202" height="12" rx="6" fill="#1e293b" stroke="none" stroke-width="1" />
+<rect x="58" y="272" width="0" height="12" rx="6" fill="url(#acc)">
+<animate attributeName="width" dur="6s" repeatCount="indefinite" values="0;0;202;202;202" keyTimes="0;0.34;0.72;0.93;1"/></rect>
+<rect x="292" y="96" width="308" height="192" rx="16" fill="#0b1220" stroke="#3b2438" stroke-width="1" />
+<text x="446" y="194" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle" >Your artwork appears here</text>
+<g clip-path="url(#reveal)">
+<rect x="300" y="104" width="292" height="176" fill="url(#art)"/>
+<circle cx="500" cy="150" r="30" fill="#fef3c7"/>
+<path d="M300 280 L390 176 L452 238 L510 188 L592 280 Z" fill="#1e1b4b" opacity="0.88"/>
+<path d="M300 280 L360 214 L430 262 L500 220 L592 280 Z" fill="#0f172a"/>
+<circle cx="340" cy="132" r="3" fill="#fff"/><circle cx="390" cy="118" r="2.5" fill="#fff"/><circle cx="555" cy="128" r="3" fill="#fff"/>
+</g>
+<g transform="translate(330 128)"><g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.800;0.870;0.93;1"/><animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" values="0.3;0.3;1.18;1;1;0.3" keyTimes="0;0.800;0.860;0.920;0.93;1"/>>
+        <path d="M0 -13 L3.5 -3.5 L13 0 L3.5 3.5 L0 13 L-3.5 3.5 L-13 0 L-3.5 -3.5 Z" fill="#fde68a"/></g></g><g transform="translate(560 118)"><g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.860;0.900;0.93;1"/><animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" values="0.3;0.3;1.18;1;1;0.3" keyTimes="0;0.860;0.900;0.940;0.93;1"/>>
+        <path d="M0 -13 L3.5 -3.5 L13 0 L3.5 3.5 L0 13 L-3.5 3.5 L-13 0 L-3.5 -3.5 Z" fill="#fde68a"/></g></g><g transform="translate(575 250)"><g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.900;0.900;0.93;1"/><animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" values="0.3;0.3;1.18;1;1;0.3" keyTimes="0;0.900;0.900;0.940;0.93;1"/>>
+        <path d="M0 -13 L3.5 -3.5 L13 0 L3.5 3.5 L0 13 L-3.5 3.5 L-13 0 L-3.5 -3.5 Z" fill="#fde68a"/></g></g><g transform="translate(345 262)"><g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.840;0.900;0.93;1"/><animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" values="0.3;0.3;1.18;1;1;0.3" keyTimes="0;0.840;0.900;0.940;0.93;1"/>>
+        <path d="M0 -13 L3.5 -3.5 L13 0 L3.5 3.5 L0 13 L-3.5 3.5 L-13 0 L-3.5 -3.5 Z" fill="#fde68a"/></g></g>
+<g transform="translate(446 306)"><g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.800;0.870;0.93;1"/><animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" values="0.3;0.3;1.18;1;1;0.3" keyTimes="0;0.800;0.860;0.920;0.93;1"/>>
+<rect x="-76" y="-15" width="152" height="30" rx="15" fill="#500724" stroke="#f472b6"/>
+<text x="0" y="5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#fbcfe8" text-anchor="middle" >Artwork ready</text></g></g>
+
+</svg>
