@@ -111,10 +111,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=khalidkhan-dev&background=0D1117&border=14532D&stroke=166534&ring=22C55E&fire=4ADE80&currStreakNum=4ADE80&sideNums=22C55E&currStreakLabel=4ADE80&sideLabels=22C55E&dates=86EFAC" alt="Khalid Abbas Khan GitHub Streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khalidkhan-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=4ADE80&text_color=FFFFFF" alt="Khalid Abbas Khan GitHub Stats"/>
-</p>
-
 ## 🤖 AI Philosophy
 
 > *"Automation should remove repetitive work, so people can focus on work that actually matters."*
