@@ -112,7 +112,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khalidkhan-dev&bg_color=0D1117&color=22C55E&line=166534&point=FFFFFF&area=true&hide_border=true&custom_title=Khalid%20Abbas%20Khan%27s%20Contribution%20Graph" width="100%" alt="Khalid Abbas Khan's GitHub Activity Graph"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=khalidkhan-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22C55E&icon_color=4ADE80&text_color=FFFFFF" alt="Khalid Abbas Khan GitHub Stats"/>
 </p>
 
 ## 🤖 AI Philosophy
