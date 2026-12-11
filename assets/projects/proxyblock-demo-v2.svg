@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="ProxyBlock animated demo">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0d1117"/><stop offset="0.55" stop-color="#101827"/><stop offset="1" stop-color="#14532d"/>
+</linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#14532d"/>
+</linearGradient>
+<linearGradient id="art" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f59e0b"/><stop offset="0.5" stop-color="#ec4899"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+
+</defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<circle cx="590" cy="18" r="120" fill="#22c55e" opacity="0.14"/>
+<circle cx="30" cy="350" r="110" fill="#14532d" opacity="0.12"/>
+<rect x="22" y="18" width="596" height="324" rx="20" fill="#111827" stroke="#2b3a52" stroke-width="1.5" />
+<circle cx="48" cy="44" r="6" fill="#ef4444"/><circle cx="70" cy="44" r="6" fill="#f59e0b"/><circle cx="92" cy="44" r="6" fill="#22c55e"/>
+<text x="116" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#f8fafc" text-anchor="start" >ProxyBlock</text>
+<text x="116" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#94a3b8" text-anchor="start" >Smart attendance • proxy-proof verification</text>
+<g><rect x="520" y="30" width="76" height="26" rx="13" fill="#22c55e" opacity="0.18"/>
+<circle cx="538" cy="43" r="5" fill="#22c55e"><animate attributeName="opacity" dur="1.4s" repeatCount="indefinite" values="0.25;1;0.25"/></circle>
+<text x="550" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#22c55e" text-anchor="start" >LIVE</text></g>
+<line x1="22" y1="78" x2="618" y2="78" stroke="#243248" stroke-width="1.5"/>
+
+<rect x="40" y="92" width="338" height="222" rx="16" fill="#0b1220" stroke="#22314d" stroke-width="1" />
+<text x="56" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#cbd5e1" text-anchor="start" >Today&#x27;s Attendance</text>
+<g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.060;0.130;0.93;1"/><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" values="0 12;0 12;0 0;0 0;0 0" keyTimes="0;0.060;0.140;0.93;1"/>><rect x="48" y="118" width="322" height="44" rx="12" fill="#162033" stroke="#263650" stroke-width="1" />
+        <circle cx="74" cy="140" r="13" fill="#22c55e" opacity="0.25"/><text x="74" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#22c55e" text-anchor="middle" >K</text>
+        <text x="96" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#e6edf3" text-anchor="start" >Khalid Abbas Khan</text><text x="352" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="end" >Present</text></g><g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.140;0.210;0.93;1"/><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" values="0 12;0 12;0 0;0 0;0 0" keyTimes="0;0.140;0.220;0.93;1"/>><rect x="48" y="174" width="322" height="44" rx="12" fill="#162033" stroke="#263650" stroke-width="1" />
+        <circle cx="74" cy="196" r="13" fill="#22c55e" opacity="0.25"/><text x="74" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#22c55e" text-anchor="middle" >A</text>
+        <text x="96" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#e6edf3" text-anchor="start" >Ali</text><text x="352" y="201" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#22c55e" text-anchor="end" >Present</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.300;0.370;0.93;1"/><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" values="-24 0;-24 0;0 0;0 0;0 0" keyTimes="0;0.300;0.380;0.93;1"/>><rect x="48" y="230" width="322" height="44" rx="12" fill="#2a1218" stroke="#ef4444" stroke-width="1.5" />
+<circle cx="74" cy="252" r="13" fill="#ef4444" opacity="0.3"/><text x="74" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#fca5a5" text-anchor="middle" >!</text>
+<text x="96" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#fecaca" text-anchor="start" >Unknown device</text><text x="96" y="266" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#f87171" text-anchor="start" >Proxy attempt detected</text>
+<text x="352" y="257" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#ef4444" text-anchor="end" >DENIED</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.520;0.590;0.93;1"/><animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" values="0 12;0 12;0 0;0 0;0 0" keyTimes="0;0.520;0.600;0.93;1"/>><rect x="48" y="282" width="322" height="24" rx="12" fill="#052e16" stroke="#166534" stroke-width="1" />
+<text x="209" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#4ade80" text-anchor="middle" >Attendance verified  •  48 present</text></g>
+<rect x="394" y="92" width="206" height="222" rx="16" fill="#0b1220" stroke="#22314d" stroke-width="1" />
+<g transform="translate(497 168)"><g>
+<animateTransform attributeName="transform" type="scale" dur="2s" repeatCount="indefinite" values="1;1.07;1"/>
+<path d="M0 -52 L42 -36 V6 C42 34 24 50 0 60 C-24 50 -42 34 -42 6 V-36 Z" fill="url(#acc)" opacity="0.92"/>
+<path d="M-18 2 L-5 16 L22 -18" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<text x="497" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f8fafc" text-anchor="middle" >Proxy Shield</text>
+<g transform="translate(497 282)"><g opacity="0"><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.440;0.510;0.93;1"/><animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" values="0.3;0.3;1.18;1;1;0.3" keyTimes="0;0.440;0.500;0.560;0.93;1"/>>
+<rect x="-72" y="-17" width="144" height="34" rx="17" fill="#ef4444"/>
+<text x="0" y="6" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle" >PROXY BLOCKED</text></g></g>
+
+</svg>

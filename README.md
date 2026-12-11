@@ -101,7 +101,7 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<img src="assets/projects/proxyblock-demo.svg" width="100%" alt="ProxyBlock animated demo"/>
+<img src="assets/projects/proxyblock-demo-v2.svg" width="100%" alt="ProxyBlock animated demo"/>
 <h3><a href="https://github.com/khalidkhan-dev/ProxyBlock">🛡️ ProxyBlock</a></h3>
 <p>Proxy-proof smart attendance system — SCD Group M project.</p>
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
