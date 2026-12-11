@@ -4,7 +4,7 @@
 
 ---
 
-<img src="assets/guide-welcome.svg" width="78%" alt="Khalid's little guide waving: Hi! I'm Khalid's little guide — scroll with me!"/>
+<img src="assets/guide-welcome-v2.svg" width="78%" alt="Khalid's little guide waving: Hi! I'm Khalid's little guide — scroll with me!"/>
 
 ## 👋 About Me
 
@@ -24,7 +24,7 @@
 
 ---
 
-<img src="assets/guide-tech.svg" width="78%" alt="Guide pointing: Here's what Khalid builds with"/>
+<img src="assets/guide-tech-v2.svg" width="78%" alt="Guide pointing: Here's what Khalid builds with"/>
 
 ## 🛠️ Tech Arsenal
 
@@ -39,7 +39,7 @@ The tools I use most in my projects — AI automation, Python and .NET.
 
 ---
 
-<img src="assets/guide-projects.svg" width="78%" alt="Guide with thumbs up: Now the fun part — check out his projects"/>
+<img src="assets/guide-projects-v2.svg" width="78%" alt="Guide with thumbs up: Now the fun part — check out his projects"/>
 
 ## 📂 Featured Projects
 
@@ -100,7 +100,7 @@ The tools I use most in my projects — AI automation, Python and .NET.
 
 ---
 
-<img src="assets/guide-activity.svg" width="78%" alt="Guide walking: And here's how often he codes"/>
+<img src="assets/guide-activity-v2.svg" width="78%" alt="Guide walking: And here's how often he codes"/>
 
 ## 📊 GitHub Activity
 
@@ -118,13 +118,13 @@ A look at what I've been building and how often I code.
   <sub>73 contributions in the last year &nbsp;·&nbsp; 10 public repositories &nbsp;·&nbsp; longest streak 3 days</sub>
 </p>
 
-<img src="assets/guide-philosophy.svg" width="78%" alt="Guide thinking: His AI philosophy, in one line"/>
+<img src="assets/guide-philosophy-v2.svg" width="78%" alt="Guide thinking: His AI philosophy, in one line"/>
 
 <p align="center">
   <img src="assets/ai-philosophy-banner-v2.svg" width="100%" alt="AI Philosophy — Automation should remove repetitive work, so people can focus on work that actually matters."/>
 </p>
 
-<img src="assets/guide-thanks.svg" width="78%" alt="Guide celebrating: Thanks for scrolling! Say hello here"/>
+<img src="assets/guide-thanks-v2.svg" width="78%" alt="Guide celebrating: Thanks for scrolling! Say hello here"/>
 
 ## 🌐 Socials
 
